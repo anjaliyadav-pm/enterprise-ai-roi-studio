@@ -12,3 +12,12 @@ python3 tests/test_roi_invariants.py
 ```
 
 > **Disclaimer:** All repositories in this portfolio are independent personal reference projects built on personal hardware using **100% synthetic or appropriately licensed public data**. Domain workflows (Enterprise Cloud ERP, EU Post-Trade Digital Securities, Retail WealthTech) and regulatory control mappings (EU AI Act, DORA, SoD) are educational demonstrators only and do not represent proprietary systems, formal certifications, or any current or former employer.
+
+## Decision Dimensions (Separated Explicitly)
+| Dimension | Options Modeled |
+| :--- | :--- |
+| **Sourcing** | Build in-house · Buy native platform · Partner ecosystem |
+| **Architecture** | Deterministic rules · Retrieval (RAG) · Agentic · Hybrid |
+| **Deployment** | Managed API · Cloud-hosted · Local open-weight model |
+| **Commercial Model** | Per-seat subscription · Per-task consumption · Outcome-based |
+| **Operating Model** | Autonomous · AI-assisted · Mandatory human-reviewed |
